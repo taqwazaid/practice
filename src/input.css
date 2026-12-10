@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+@theme{
+    --color-primary : #23A6F0;
+    --color-bgColor : #252B42;
+    --font-main : "Montserrat", sans-serif;
+}
+
+@utility nav-hover{
+    @apply hover:text-primary duration-100 inline-block hover:scale-110;
+
+}
